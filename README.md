@@ -86,3 +86,22 @@ curl -H "x-admin-token: YOUR_TOKEN" http://localhost:3000/api/admin/orders
 custom cursor, magnetic buttons, 3D product tilt, parallax, scroll-speed
 marquees, the expanding statement image, counters and fly-to-bag. It all turns
 off automatically for visitors whose device asks for reduced motion.
+
+## Deploy (Vercel)
+
+Live at **https://softboys-rosy.vercel.app**. Every push to `main` on GitHub
+redeploys automatically.
+
+In Vercel → Project → Settings → Environment Variables, set:
+
+| name | value |
+|---|---|
+| `DATABASE_URL` | a Postgres URL (Vercel → Storage → Neon adds it for you). Without it the site uses a temporary database that loses orders. |
+| `PAYSTACK_SECRET_KEY` | your Paystack secret key (checkout is off without it) |
+| `ADMIN_TOKEN` | a long random string for `/admin.html` |
+| `SITE_URL` | `https://softboys-rosy.vercel.app` (or your own domain) |
+
+After changing variables, redeploy (Deployments → ⋯ → Redeploy).
+On Vercel the tracking panel checks for updates every 10 seconds instead of
+holding a live connection. Set Paystack's webhook URL to
+`https://softboys-rosy.vercel.app/api/paystack/webhook`.
