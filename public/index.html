@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SOFTBOYS.NG — Contemporary essentials, confident everyday style. Designed in Lagos.">
+  <meta name="theme-color" content="#0d0d0c">
+  <title>SOFTBOYS.NG — Wear Your Confidence</title>
+  <link rel="icon" href="softboy-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="pl-word"><span>S</span><span>O</span><span>F</span><span>T</span><span>B</span><span>O</span><span>Y</span><span>S</span></div>
+    <div class="pl-meta"><span>LAGOS — DROP 001</span><span><b id="plCount">0</b>%</span></div>
+    <div class="pl-bar"><span id="plBar"></span></div>
+  </div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <button class="track-tab" id="trackTab" type="button" data-open="track" aria-label="Track your order">
+    <span class="tt-dot"></span><span class="tt-label" id="trackTabLabel">Track order</span>
+  </button>
+
+  <div class="announcement">
+    <div class="announcement-track">
+      <span>COMPLIMENTARY DELIVERY ON ORDERS OVER ₦150,000</span><i>✳</i>
+      <span>DESIGNED IN LAGOS</span><i>✳</i>
+      <span>SECURE CHECKOUT WITH PAYSTACK</span><i>✳</i>
+      <span>COMPLIMENTARY DELIVERY ON ORDERS OVER ₦150,000</span><i>✳</i>
+      <span>DESIGNED IN LAGOS</span><i>✳</i>
+      <span>SECURE CHECKOUT WITH PAYSTACK</span><i>✳</i>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <a class="wordmark" href="#top" aria-label="Softboys home">SOFTBOYS<span>.NG</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#story">Story</a><a href="#" data-open="track">Track order</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+      <button class="icon-btn bag-button" id="cartToggle" aria-label="Open shopping bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span class="cart-count" id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#shop">Shop collection</a><a href="#collections">Collections</a><a href="#story">Our story</a><a href="#" data-open="track">Track an order</a>
+  </div>
+
+  <main id="top">
+    <section class="hero" data-cursor="Scroll">
+      <div class="hero-media" id="heroMedia">
+        <video autoplay muted loop playsinline preload="auto" poster="softboys background.png">
+          <source src="varsity-video.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero-shade"></div>
+      <div class="hero-content" id="heroContent">
+        <p class="eyebrow light reveal">THE SOFTBOYS UNIFORM — DROP 001</p>
+        <h1 data-split>Quiet confidence.<br><em>Unmistakable</em> presence.</h1>
+        <p class="hero-copy reveal">Everyday pieces for people who move with intention. Find your fit. Make it yours.</p>
+        <div class="hero-ctas reveal">
+          <a class="button button-light" href="#shop">Shop the drop <span>↗</span></a>
+          <a class="button button-ghost" href="#collections">Explore collections</a>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <div class="glass-chip"><span class="live-dot"></span><span id="heroStock">Drop 001 — live now</span></div>
+        <span>LAGOS — MADE FOR EVERYWHERE</span>
+      </div>
+      <div class="scroll-cue" aria-hidden="true"><span></span></div>
+    </section>
+
+    <section class="ticker" aria-label="Brand statement">
+      <div class="ticker-track" data-marquee="1">
+        <span>SWAG IS ETERNAL</span><i>✳</i><span>DRESS LIKE YOU MEAN IT</span><i>✳</i><span>SOFTBOYS</span><i>✳</i><span>QUIET CONFIDENCE</span><i>✳</i>
+        <span>SWAG IS ETERNAL</span><i>✳</i><span>DRESS LIKE YOU MEAN IT</span><i>✳</i><span>SOFTBOYS</span><i>✳</i><span>QUIET CONFIDENCE</span><i>✳</i>
+      </div>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="intro-label"><span class="eyebrow">01 / THE PHILOSOPHY</span></div>
+      <div class="intro-main">
+        <h2 data-split>Style is how you show up <em>without</em> saying a word.</h2>
+        <div class="intro-bottom reveal">
+          <p>SOFTBOYS.NG is built around the art of everyday dressing — considered silhouettes, easy confidence and pieces that work as hard as you do. Less noise. More presence.</p>
+          <div class="stats">
+            <div><strong><span data-count="240">240</span><small>gsm</small></strong><span>Heavyweight cotton</span></div>
+            <div><strong><span data-count="24">24</span><small>hr</small></strong><span>Lagos dispatch</span></div>
+            <div><strong><span data-count="7">7</span><small>day</small></strong><span>Easy exchanges</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="collections section-pad" id="collections">
+      <div class="section-heading"><div><p class="eyebrow">02 / FIND YOUR EXPRESSION</p><h2 data-split>Made to move <em>with you.</em></h2></div><p class="heading-note">A considered wardrobe for <br>all the ways you show up.</p></div>
+      <div class="collection-grid">
+        <a class="collection-card collection-large clip-reveal" data-cursor="Shop" href="#shop" data-filter-link="tops"><img data-parallax="0.12" src="images/model/varsity-portrait.jpg" alt="Model wearing the Softboys Varsity Jacket" loading="lazy" style="object-position:center 12%"><span class="collection-number">01</span><span class="collection-title"><span>The Everyday Edit<small>Tops &amp; layers</small></span><b>↗</b></span></a>
+        <a class="collection-card clip-reveal" data-cursor="Shop" href="#shop" data-filter-link="bottoms"><img data-parallax="0.12" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85" alt="Modern streetwear look" loading="lazy"><span class="collection-number">02</span><span class="collection-title"><span>Off-Duty<small>Trousers &amp; cargos</small></span><b>↗</b></span></a>
+        <a class="collection-card clip-reveal" data-cursor="Shop" href="#shop" data-filter-link="accessories"><img data-parallax="0.12" src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85" alt="Fashion accessories and styling" loading="lazy"><span class="collection-number">03</span><span class="collection-title"><span>The Finishing Touch<small>Accessories</small></span><b>↗</b></span></a>
+      </div>
+    </section>
+
+    <section class="shop section-pad" id="shop">
+      <div class="section-heading shop-heading"><div><p class="eyebrow">03 / THE CURRENT ROTATION</p><h2 data-split>Shop the <em>edit.</em></h2></div><span class="result-count" id="resultCount"></span></div>
+      <div class="shop-toolbar">
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter active" data-filter="all">All pieces</button><button class="filter" data-filter="tops">Tops</button><button class="filter" data-filter="bottoms">Bottoms</button><button class="filter" data-filter="accessories">Accessories</button>
+        </div>
+        <label class="sort-label">Sort <select id="sortSelect"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="statement">
+      <div class="statement-image" data-parallax="0.18"></div>
+      <div class="statement-content">
+        <p class="eyebrow light">04 / A DIFFERENT KIND OF STANDARD</p>
+        <h2 data-split>Be comfortable in your <em>own lane.</em></h2>
+        <p>Not made to follow every trend. Made to build a style that feels like you.</p>
+        <a class="button button-outline" href="#shop">Find your piece <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="mega" aria-hidden="true">
+      <div class="mega-track" data-marquee="1">
+        <span>Dress like you mean it</span><i>✳</i><span class="solid">Softboys</span><i>✳</i><span>Swag is eternal</span><i>✳</i>
+        <span>Dress like you mean it</span><i>✳</i><span class="solid">Softboys</span><i>✳</i><span>Swag is eternal</span><i>✳</i>
+      </div>
+      <div class="mega-track alt" data-marquee="-1">
+        <span class="solid">Quiet confidence</span><i>✳</i><span>Made in Lagos</span><i>✳</i><span class="solid">Drop 001</span><i>✳</i>
+        <span class="solid">Quiet confidence</span><i>✳</i><span>Made in Lagos</span><i>✳</i><span class="solid">Drop 001</span><i>✳</i>
+      </div>
+    </section>
+
+    <section class="perks section-pad">
+      <div class="perk"><span>01</span><h3>Free Lagos delivery</h3><p>On orders over ₦150,000. Everywhere else in Nigeria in 2–4 working days.</p></div>
+      <div class="perk"><span>02</span><h3>Secure checkout</h3><p>Card, bank transfer and USSD through Paystack. We never see your card details.</p></div>
+      <div class="perk"><span>03</span><h3>7-day exchanges</h3><p>Wrong size? Send it back unworn within 7 days and we'll swap it.</p></div>
+    </section>
+
+    <section class="newsletter section-pad">
+      <div><p class="eyebrow">05 / STAY IN THE LOOP</p><h2 data-split>Good things are <em>coming.</em></h2></div>
+      <form id="newsletterForm" class="newsletter-form" novalidate>
+        <label for="newsletterEmail">Be first to know about new drops, restocks and SOFTBOYS stories.</label>
+        <div class="email-row"><input type="email" id="newsletterEmail" placeholder="Your email address" autocomplete="email" required><button type="submit">Join <span>↗</span></button></div>
+        <small id="newsletterMessage">By subscribing, you agree to receive updates from SOFTBOYS.NG.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-top">
+      <div><a class="wordmark footer-logo" href="#top">SOFTBOYS<span>.NG</span></a><p>Quiet confidence.<br>Unmistakable presence.</p></div>
+      <div class="footer-cols">
+        <div><h4>Shop</h4><a href="#shop" data-filter-link="tops">Tops</a><a href="#shop" data-filter-link="bottoms">Bottoms</a><a href="#shop" data-filter-link="accessories">Accessories</a></div>
+        <div><h4>Help</h4><a href="#" data-open="track">Track order</a><a href="mailto:hello@softboys.ng">hello@softboys.ng</a><a href="#top">Back to top ↑</a></div>
+        <div><h4>Follow</h4><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://tiktok.com/" target="_blank" rel="noreferrer">TikTok ↗</a></div>
+      </div>
+    </div>
+    <div class="footer-giant" aria-hidden="true">SOFTBOYS</div>
+    <div class="footer-bottom"><span>© <span id="year"></span> SOFTBOYS.NG. All rights reserved.</span><span>Lagos, Nigeria</span></div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Cart drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h3>Shopping bag <span id="drawerCount">(0)</span></h3></div><button class="close-btn" id="closeCart" aria-label="Close bag">×</button></div>
+    <div class="delivery-meter" id="deliveryMeter"><p id="deliveryText"></p><div class="meter"><span id="deliveryBar"></span></div></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">₦0</strong></div>
+      <p>Delivery is calculated at checkout.</p>
+      <button class="button button-dark checkout-btn" id="checkoutButton">Continue to checkout <span>↗</span></button>
+      <small class="secure-note"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Secure payment powered by Paystack</small>
+    </div>
+  </aside>
+
+  <!-- Search -->
+  <div class="search-panel" id="searchPanel">
+    <button class="close-btn" id="closeSearch" aria-label="Close search">×</button>
+    <p class="eyebrow">WHAT ARE YOU LOOKING FOR?</p>
+    <input type="search" id="searchInput" placeholder="Search the collection…" autocomplete="off">
+    <div class="search-results" id="searchResults"></div>
+  </div>
+
+  <!-- Product details -->
+  <div class="modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalProductName">
+    <div class="modal-card product-modal-card">
+      <button class="close-btn modal-close" data-close type="button" aria-label="Close product details">×</button>
+      <div class="modal-media"><img id="modalProductImage" src="" alt=""><div class="modal-thumbs" id="modalThumbs"></div></div>
+      <div class="product-modal-info">
+        <p class="eyebrow" id="modalProductCategory"></p>
+        <h2 id="modalProductName">Product name</h2>
+        <strong class="modal-price" id="modalProductPrice"></strong>
+        <p class="modal-description" id="modalProductDescription"></p>
+        <div class="size-block">
+          <div class="size-head"><span>Select size</span><span id="modalStock" class="stock-note"></span></div>
+          <div class="size-options" id="sizeOptions"></div>
+        </div>
+        <button class="button button-dark full" id="modalAddToCart" type="button">Add to bag <span>↗</span></button>
+        <ul class="modal-perks"><li>Free Lagos delivery over ₦150,000</li><li>7-day exchanges on unworn pieces</li></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout -->
+  <div class="modal" id="checkoutModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-card checkout-card">
+      <button class="close-btn modal-close" data-close type="button" aria-label="Close checkout">×</button>
+      <form id="checkoutForm" class="checkout-form" novalidate>
+        <p class="eyebrow">SOFTBOYS.NG / CHECKOUT</p>
+        <h2 id="checkoutTitle">Complete your <em>order.</em></h2>
+        <div class="field-grid">
+          <label class="field full"><span>Email address *</span><input type="email" id="checkoutEmail" autocomplete="email" placeholder="name@example.com" required></label>
+          <label class="field"><span>Full name *</span><input type="text" id="checkoutName" autocomplete="name" placeholder="Kolawole Davies" required></label>
+          <label class="field"><span>Phone</span><input type="tel" id="checkoutPhone" autocomplete="tel" placeholder="0803 000 0000"></label>
+          <label class="field full"><span>Delivery address *</span><input type="text" id="checkoutDelivery" autocomplete="street-address" placeholder="Street address, city, state" required></label>
+        </div>
+        <button type="submit" class="button button-dark full" id="checkoutPayBtn">Pay <span id="checkoutPayBtnAmount">₦0</span> with Paystack ↗</button>
+        <div id="checkoutFeedback" class="feedback" role="alert"></div>
+      </form>
+      <aside class="checkout-summary">
+        <p class="eyebrow">ORDER SUMMARY</p>
+        <div id="checkoutLines" class="summary-lines"></div>
+        <div class="summary-row"><span>Subtotal</span><strong id="checkoutSubtotal">₦0</strong></div>
+        <div class="summary-row"><span>Delivery</span><strong id="checkoutDeliveryFee">₦0</strong></div>
+        <div class="summary-row total"><span>Total</span><strong id="checkoutTotal">₦0</strong></div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Confirmation -->
+  <div class="modal" id="confirmationModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+    <div class="modal-card narrow">
+      <button class="close-btn modal-close" data-close type="button" aria-label="Close">×</button>
+      <div class="modal-body">
+        <div class="success-mark">✓</div>
+        <p class="eyebrow ok">PAYMENT VERIFIED</p>
+        <h2 id="confirmTitle">Order <em>confirmed.</em></h2>
+        <p class="muted">Thank you for shopping with SOFTBOYS.NG. We've received your payment and are getting your pieces ready. Save your tracking number to follow your parcel live.</p>
+        <div class="confirm-tracking" id="confirmTracking" hidden>
+          <span>Your tracking number</span>
+          <button type="button" class="tn-big" id="confirmTrackingNumber" title="Copy tracking number"></button>
+        </div>
+        <div class="order-box" id="confirmationDetails"></div>
+        <div class="confirm-actions">
+          <button class="button button-dark" id="confirmTrackBtn" type="button">Track live <span>↗</span></button>
+          <button class="button button-quiet" data-close type="button">Keep shopping</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Live tracking side panel -->
+  <aside class="track-panel" id="trackPanel" aria-hidden="true" aria-label="Order tracking">
+    <div class="tp-head">
+      <div><p class="eyebrow">LIVE ORDER TRACKING</p><h3>Where's my <em>order?</em></h3></div>
+      <button class="close-btn" id="closeTrack" type="button" aria-label="Close tracking">×</button>
+    </div>
+    <form class="tp-search" id="trackForm" novalidate>
+      <input id="trackInput" placeholder="SB 0000 0000 00 NG" autocomplete="off" spellcheck="false" aria-label="Tracking number">
+      <button type="submit">Track <span>↗</span></button>
+    </form>
+    <button class="tp-alt-toggle" id="trackAltToggle" type="button">No tracking number? Find it with your order reference</button>
+    <form class="tp-alt" id="trackAltForm" hidden novalidate>
+      <input id="trackRef" placeholder="Order reference (SB-XXXXXXXX-XXXXXX)" autocomplete="off">
+      <input id="trackEmail" type="email" placeholder="Email used at checkout" autocomplete="email">
+      <button type="submit">Find my order</button>
+    </form>
+    <div class="tp-result" id="trackResult">
+      <div class="tp-empty">
+        <svg viewBox="0 0 120 80" aria-hidden="true"><path class="tp-empty-road" d="M6 60 C 40 60, 50 20, 80 24 S 110 40, 114 30"/><g class="tp-empty-van"><rect x="-12" y="-9" width="16" height="12" rx="2"/><path d="M4 -5h5l3 4v4H4z"/><circle cx="-6" cy="4" r="2.5"/><circle cx="7" cy="4" r="2.5"/></g></svg>
+        <p>Enter the tracking number from your order confirmation. Your parcel's journey appears here and updates live.</p>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+  <script src="tracking.js"></script>
+  <script src="motion.js"></script>
+</body>
+</html>

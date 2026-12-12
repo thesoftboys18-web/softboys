@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>SOFTBOYS.NG — Orders</title>
+  <link rel="icon" href="softboy-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Manrope:wght@500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin">
+  <header class="admin-head">
+    <a class="wordmark" href="/">SOFTBOYS<span>.NG</span></a>
+    <span class="admin-badge">Orders</span>
+    <div class="admin-head-actions">
+      <span class="admin-sync" id="adminSync"></span>
+      <button class="button button-quiet" id="adminLogout" type="button" hidden>Sign out</button>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <section class="admin-login" id="adminLogin">
+      <p class="eyebrow">STAFF ONLY</p>
+      <h1>Order <em>control room.</em></h1>
+      <p class="muted">Enter the ADMIN_TOKEN from your server's .env file.</p>
+      <form id="adminLoginForm" class="email-row">
+        <input type="password" id="adminToken" placeholder="Admin token" autocomplete="current-password" required>
+        <button type="submit">Enter <span>↗</span></button>
+      </form>
+      <p class="feedback error" id="adminLoginError"></p>
+    </section>
+
+    <section id="adminApp" hidden>
+      <div class="admin-stats" id="adminStats"></div>
+      <div class="admin-toolbar">
+        <div class="filter-tabs" id="adminFilters">
+          <button class="filter active" data-f="active">To fulfil</button>
+          <button class="filter" data-f="delivered">Delivered</button>
+          <button class="filter" data-f="pending">Unpaid</button>
+          <button class="filter" data-f="all">All</button>
+        </div>
+      </div>
+      <div class="admin-orders" id="adminOrders"></div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="admin.js"></script>
+</body>
+</html>
