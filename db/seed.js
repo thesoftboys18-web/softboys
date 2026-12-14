@@ -6,9 +6,18 @@ const img = id => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=1000
 const APPAREL = ["S", "M", "L", "XL", "XXL"];
 const WAIST = ["30", "32", "34", "36", "38"];
 const MODEL = name => `/images/model/${name}.jpg`;
+const JACKET = name => `/images/jackets/${name}.jpg`;
 
 module.exports = [
-  { slug: "softboys-varsity-jacket", name: "Softboys Varsity Jacket", category: "tops", label: "BESTSELLER", price: 28000, featured_rank: 1, stock: 24, sizes: APPAREL,
+  { slug: "flames-in-shadow-varsity-2027", name: "Flames in Shadow Varsity 2027", category: "jackets", label: "NEW 2027", price: 95000, featured_rank: 0, stock: 20, sizes: APPAREL,
+    image: JACKET("flames-in-shadow-front"),
+    gallery: [JACKET("flames-in-shadow-front"), JACKET("flames-in-shadow-back")],
+    description: "All-black wool body with black leather sleeves and red-striped rib trim. A chenille SB flame crest sits on the chest; on the back, a full flame crest burns over tonal leather flames you only catch in the light." },
+  { slug: "f1-dreams-varsity-2027-lagos", name: "F1 Dreams Varsity 2027 Lagos", category: "jackets", label: "NEW 2027", price: 110000, featured_rank: 0, stock: 20, sizes: APPAREL,
+    image: JACKET("f1-dreams-front"),
+    gallery: [JACKET("f1-dreams-front"), JACKET("f1-dreams-back")],
+    description: "Black wool body with red, cream and black panelled leather sleeves, racing patches down both arms and chequered-flag chenille across the back under SOFTBOYS / RACING DIVISION. Built for the fast lane, made in Lagos." },
+  { slug: "softboys-varsity-jacket", name: "Softboys Varsity Jacket", category: "jackets", label: "BESTSELLER", price: 28000, featured_rank: 1, stock: 24, sizes: APPAREL,
     image: MODEL("varsity-closeup"),
     gallery: [MODEL("varsity-closeup"), MODEL("varsity-front"), MODEL("varsity-side"), MODEL("varsity-back")],
     description: "Heavyweight wool-blend body, contrast sleeves and chenille SB crest. Cut slightly boxy so it layers over a hoodie." },

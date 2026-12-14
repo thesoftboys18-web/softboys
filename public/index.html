@@ -112,7 +112,7 @@
       <div class="section-heading shop-heading"><div><p class="eyebrow">03 / THE CURRENT ROTATION</p><h2 data-split>Shop the <em>edit.</em></h2></div><span class="result-count" id="resultCount"></span></div>
       <div class="shop-toolbar">
         <div class="filter-tabs" id="filterTabs">
-          <button class="filter active" data-filter="all">All pieces</button><button class="filter" data-filter="tops">Tops</button><button class="filter" data-filter="bottoms">Bottoms</button><button class="filter" data-filter="accessories">Accessories</button>
+          <button class="filter active" data-filter="all">All pieces</button><button class="filter" data-filter="tops">Tops</button><button class="filter" data-filter="jackets">Jackets</button><button class="filter" data-filter="bottoms">Bottoms</button><button class="filter" data-filter="accessories">Accessories</button>
         </div>
         <label class="sort-label">Sort <select id="sortSelect"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label>
       </div>
@@ -160,7 +160,7 @@
     <div class="footer-top">
       <div><a class="wordmark footer-logo" href="#top">SOFTBOYS<span>.NG</span></a><p>Quiet confidence.<br>Unmistakable presence.</p></div>
       <div class="footer-cols">
-        <div><h4>Shop</h4><a href="#shop" data-filter-link="tops">Tops</a><a href="#shop" data-filter-link="bottoms">Bottoms</a><a href="#shop" data-filter-link="accessories">Accessories</a></div>
+        <div><h4>Shop</h4><a href="#shop" data-filter-link="tops">Tops</a><a href="#shop" data-filter-link="jackets">Jackets</a><a href="#shop" data-filter-link="bottoms">Bottoms</a><a href="#shop" data-filter-link="accessories">Accessories</a></div>
         <div><h4>Help</h4><a href="#" data-open="track">Track order</a><a href="mailto:hello@softboys.ng">hello@softboys.ng</a><a href="#top">Back to top ↑</a></div>
         <div><h4>Follow</h4><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://tiktok.com/" target="_blank" rel="noreferrer">TikTok ↗</a></div>
       </div>
@@ -196,7 +196,15 @@
   <div class="modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalProductName">
     <div class="modal-card product-modal-card">
       <button class="close-btn modal-close" data-close type="button" aria-label="Close product details">×</button>
-      <div class="modal-media"><img id="modalProductImage" src="" alt=""><div class="modal-thumbs" id="modalThumbs"></div></div>
+      <div class="modal-media">
+        <img id="modalProductImage" src="" alt="">
+        <div class="spin-stage" id="spinStage" hidden aria-label="3D view. Drag to turn the jacket around.">
+          <div class="spin-card" id="spinCard"><img class="spin-face spin-front" id="spinFront" alt=""><img class="spin-face spin-back" id="spinBack" alt=""></div>
+          <span class="spin-hint" id="spinHint">Drag to turn ⟲</span>
+        </div>
+        <button type="button" class="view3d-btn" id="view3dBtn" hidden>3D view</button>
+        <div class="modal-thumbs" id="modalThumbs"></div>
+      </div>
       <div class="product-modal-info">
         <p class="eyebrow" id="modalProductCategory"></p>
         <h2 id="modalProductName">Product name</h2>

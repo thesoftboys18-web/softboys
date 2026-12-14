@@ -227,6 +227,7 @@ function openProductDetails(id) {
     : "";
   showPhoto(p.image);
   $("modalProductImage").alt = p.name;
+  setupSpin(p);
   $("modalProductName").textContent = p.name;
   $("modalProductCategory").textContent = `SOFTBOYS.NG / ${p.category.toUpperCase()}${p.label ? ` / ${p.label}` : ""}`;
   $("modalProductPrice").textContent = money(p.price);
@@ -237,6 +238,78 @@ function openProductDetails(id) {
   updateModalButton();
   openModal("productModal");
 }
+
+/* ---------- 3D view (jackets): drag to turn front <-> back ---------- */
+const spin = { angle: 0, dragging: false, lastX: 0, velocity: 0, raf: 0, on: false };
+
+function spinFaces(p) {
+  const photos = photosOf(p);
+  if (p.category !== "jackets" || photos.length < 2) return null;
+  const front = photos.find(src => /front/i.test(src)) || photos[0];
+  const back = photos.find(src => /back/i.test(src)) || photos[photos.length - 1];
+  return front === back ? null : { front, back };
+}
+
+function setSpinAngle(a) {
+  spin.angle = a;
+  $("spinCard").style.transform = `rotateY(${a}deg)`;
+}
+
+function show3d(on) {
+  spin.on = on;
+  $("spinStage").hidden = !on;
+  $("modalProductImage").hidden = on;
+  $("modalThumbs").hidden = on;
+  $("view3dBtn").textContent = on ? "Photos" : "3D view";
+  $("view3dBtn").setAttribute("aria-pressed", String(on));
+  if (on) { setSpinAngle(-15); $("spinHint").classList.remove("gone"); }
+}
+
+function setupSpin(p) {
+  const faces = spinFaces(p);
+  $("view3dBtn").hidden = !faces;
+  show3d(false);
+  if (!faces) return;
+  $("spinFront").src = faces.front;
+  $("spinBack").src = faces.back;
+  $("spinFront").alt = `${p.name}, front`;
+  $("spinBack").alt = `${p.name}, back`;
+}
+
+$("view3dBtn").addEventListener("click", () => show3d(!spin.on));
+
+function spinCoast() {
+  if (spin.dragging) return;
+  spin.velocity *= 0.94;
+  if (Math.abs(spin.velocity) < 0.05) return;
+  setSpinAngle(spin.angle + spin.velocity);
+  spin.raf = requestAnimationFrame(spinCoast);
+}
+
+$("spinStage").addEventListener("pointerdown", event => {
+  spin.dragging = true;
+  spin.lastX = event.clientX;
+  spin.velocity = 0;
+  cancelAnimationFrame(spin.raf);
+  $("spinStage").setPointerCapture(event.pointerId);
+  $("spinHint").classList.add("gone");
+});
+$("spinStage").addEventListener("pointermove", event => {
+  if (!spin.dragging) return;
+  const dx = event.clientX - spin.lastX;
+  spin.lastX = event.clientX;
+  spin.velocity = dx * 0.5;
+  setSpinAngle(spin.angle + dx * 0.5);
+});
+["pointerup", "pointercancel"].forEach(type => $("spinStage").addEventListener(type, () => {
+  spin.dragging = false;
+  spin.raf = requestAnimationFrame(spinCoast);
+}));
+$("spinStage").tabIndex = 0;
+$("spinStage").addEventListener("keydown", event => {
+  if (event.key === "ArrowLeft") setSpinAngle(spin.angle - 15);
+  if (event.key === "ArrowRight") setSpinAngle(spin.angle + 15);
+});
 
 function updateModalButton() {
   const p = productById(selected.id);
